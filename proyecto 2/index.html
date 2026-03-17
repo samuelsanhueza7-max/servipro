@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicio Técnico pro</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0d6efd;
+}
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1581092918056-0c4c3acd3789") center/cover;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:32px;
+    text-shadow:2px 2px 5px black;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+    text-align:center;
+}
+
+/* IMÁGENES (LA CLAVE 🔥) */
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    display:block;
+}
+
+/* CONTENIDO DENTRO DE LA CARD */
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-top:0;
+}
+
+.about{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin-bottom:10px;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+.contact button,
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact button:hover,
+button:hover{
+    background:#084298;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Servicio Técnico Pro</h1>
+<p>Reparación de computadoras, notebooks e impresoras</p>
+</header>
+
+<nav>
+<a href="#servicios">Servicios</a>
+<a href="#nosotros">Nosotros</a>
+</nav>
+
+<div class="hero">
+Servicio Técnico Profesional
+</div>
+
+<section id="servicios" class="container">
+<h2>Servicios</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="pc.jpg" alt="Reparacion pcs">
+<div class="card-content">
+<h3>Reparación de PCs</h3>
+<p>Solucionamos fallas de hardware y software.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="not.jpg" alt="Reparacion notebook">
+<div class="card-content">
+<h3>Reparación de Notebooks</h3>
+<p>Cambio de pantalla, teclado, batería y más.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="soporteempresa.jpg" alt="Soporte empresas">
+<div class="card-content">
+<h3>Soporte a Empresas</h3>
+<p>Mantenimiento y soporte técnico profesional.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="impresora.jpg" alt="Mantenimiento de impresoras">
+<div class="card-content">
+<h3>Reparacion de impresora</h3>
+<p>Mantenimiento y reparacion de impresora.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="nosotros" class="container">
+<div class="about">
+<h2>Sobre Nosotros</h2>
+<p>
+Somos un servicio técnico especializado en reparación y actualización de equipos computacionales.
+También realizamos mantenimiento de impresoras y consolas de videojuegos.
+</p>
+
+<a href="contacto.html">
+<button type="button">Contáctanos</button>
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Servicio Técnico Pro | Todos los derechos reservados</p>
+<p>Desarrollador: Samuel Sanhueza</p>
+</footer>
+
+</body>
+</html>

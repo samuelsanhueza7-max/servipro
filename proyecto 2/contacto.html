@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicio Técnico Pro</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* 👇 nueva clase */
+.form-registre{
+    width:90%;
+    max-width:600px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    color:#0d6efd;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* botón volver */
+.btn-volver{
+    display:block;
+    width:90%;
+    max-width:600px;
+    margin:0 auto 30px;
+    text-align:center;
+    background:#6c757d;
+    color:white;
+    padding:12px;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.btn-volver:hover{
+    background:#5a6268;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Servicio Técnico Pro</h1>
+<p>Contáctanos para reparar tu equipo</p>
+</header>
+
+<!-- 👇 ahora usa la clase form-registre -->
+<section class="form-registre">
+
+<h2>Comunícate con nosotros</h2>
+
+<form action="https://formspree.io/f/xyknbdgd" method="POST">
+
+<input type="text" name="nombre" placeholder="Tu nombre" required>
+
+<input type="email" name="correo" placeholder="Tu correo" required>
+
+<input type="Numero" name="Telefono" placeholder="Numero" required>
+
+<textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+<button type="submit">Enviar mensaje</button>
+
+</form>
+
+</section>
+
+<!-- 👇 botón corregido -->
+<a href="index.html" class="btn-volver">Volver a la página principal</a>
+
+<footer>
+<p>© 2026 Servicio Técnico Pro | Todos los derechos reservados</p>
+<p>Desarrollador: Samuel Sanhueza</p>
+</footer>
+
+</body>
+</html>
